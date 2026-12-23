@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/chohle/chohle/compare/v0.1.0...v0.1.1) (2026-12-23)
+
+
+### Documentation
+
+* written changelog for 0.1.0 ([#160](https://github.com/chohle/chohle/issues/160)) ([c6cc53a](https://github.com/chohle/chohle/commit/c6cc53aa4190ee55c6a579f264f5828947af5ced))
+
 ## [0.1.0](https://github.com/chohle/chohle/compare/v0.0.1...v0.1.0) (2026-12-23)
 
 chohle 0.1.0 is the first release that works for a company as well as for one person. It adds users with roles, safer sign-in, letters, an MCP server, automatic backups and a reworked interface.
